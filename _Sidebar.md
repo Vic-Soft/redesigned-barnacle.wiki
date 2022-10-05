@@ -1,2 +1,2 @@
-* [Home][Home]
-    * [Getting On][Getting-On]
+* [Home](Home)
+    * [Getting On](Getting-On)
